@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# C build output
+binaries/c/learn/bin/
+binaries/c/test_bits
+binaries/c/test_solution
