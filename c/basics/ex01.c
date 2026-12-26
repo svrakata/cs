@@ -18,5 +18,9 @@ int main(void)
     printf("double is %zu bytes\n", sizeof(d));
     float f = 3.14;
     printf("float is %zu bytes\n", sizeof(f));
+
+    bool b = true;
+    printf("bool is %zu bytes\n", sizeof(b));
+
     return 0;
 }

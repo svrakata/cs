@@ -12,6 +12,6 @@ __pycache__/
 .claude/settings.local.json
 
 # C build output
-binaries/c/learn/bin/
+c/*/bin/
 binaries/c/test_bits
 binaries/c/test_solution

@@ -1,3 +1,4 @@
+# Shared build rules. Each topic folder's Makefile includes this file.
 .PRECIOUS: bin/%
 
 CC = gcc
@@ -10,5 +11,6 @@ bin/%: %.c
 run-%: bin/%
 	./$<
 
-clean: 
+.PHONY: clean
+clean:
 	rm -rf bin
