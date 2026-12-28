@@ -6,7 +6,7 @@ CFLAGS = -std=c23 -Wall -Wextra -g -fsanitize=undefined,address
 
 bin/%: %.c
 	@mkdir -p bin
-	$(CC) $(CFLAGS) $< -o $@
+	$(CC) $(CFLAGS) $< -o $@ $(LDLIBS)
 
 run-%: bin/%
 	./$<
